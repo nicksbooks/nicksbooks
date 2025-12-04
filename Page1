@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Website</title>
+  <style>
+    body { font-family: Arial; }
+    h1 { color: darkblue; }
+  </style>
+</head>
+<body>
+  <h1>Hello! Welcome to my website.</h1>
+  <p>This is my first webpage.</p>
+</body>
+</html>
